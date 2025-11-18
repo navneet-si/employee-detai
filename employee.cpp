@@ -1,7 +1,9 @@
-#include<iostream.h>
+#include <string>
+#include<iostream>
+using namespace std;
 int main(){
-int id = 1 
-String name = "navneet"
-String Department = "cse"
+int id = 1; 
+string name = "navneet";
+string Department = "cse";
 return 0;
 }
